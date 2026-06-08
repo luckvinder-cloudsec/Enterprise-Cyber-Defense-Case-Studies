@@ -1,0 +1,5 @@
+Case Study 1:
+Hybrid Ransomware Recovery Architecture
+
+Case Study 2:
+Multi-Region Cyber Defence Architecture
